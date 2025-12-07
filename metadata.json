@@ -1,0 +1,5 @@
+{
+  "name": "Fruit Catcher",
+  "description": "A fast-paced arcade game where you control a basket to catch falling fruits. Avoid missing them to achieve the highest score!",
+  "requestFramePermissions": []
+}
